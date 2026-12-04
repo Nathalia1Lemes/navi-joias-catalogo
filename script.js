@@ -4,7 +4,7 @@
   2. Troque o perfil do Instagram em instagramUrl.
   3. Para cadastrar produtos, copie um objeto dentro da lista products e altere nome, categoria, preço, descrição e imagem.
 */
-const whatsappNumber ="5514996868135"; // Exemplo: "5511999999999" — preencha com o número da loja
+const whatsappNumber ="5514997520639"; // Exemplo: "5511999999999" — preencha com o número da loja
 const instagramUrl = "https://www.instagram.com/navijoias_/";   // Exemplo: "https://www.instagram.com/sualoja/"
 
 const products = [
