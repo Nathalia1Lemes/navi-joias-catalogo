@@ -40,8 +40,8 @@ const products = [
   },
   {
     id: 6, name: "Mini Argola Zircônia Colorido", category: "brincos", price: "R$ 19,90",
-    description: "Esgotado",
-    tag: "",
+    description: "",
+    tag: "Esgotado",
     image: "Imagens/Brinco_argolinha_colorido.jpeg"
   },
   {
@@ -125,7 +125,7 @@ const products = [
   {
     id: 20, name: "Brinco Zircônia Cristal - Prata", category: "brincos", price: "R$ 29,90",
     description: "",
-    tag: "",
+    tag: "Esgotado",
     image:"Imagens/Brinco_prata.jpeg"
   },
   {
@@ -167,7 +167,7 @@ const products = [
   {
     id: 27, name: "Colar Riviera Inicial - Dourado", category: "colares", price: "R$ 47,00",
     description: "",
-    tag: "",
+    tag: "Esgotado",
     image:"Imagens/Colar_letraR.jpeg"
   },
   {
@@ -257,7 +257,7 @@ const products = [
   {
     id: 42, name: "Brinco Earcuff Cristal - Prata", category: "brincos", price: "R$ 34,00",
     description: "",
-    tag: "",
+    tag: "Esgotado",
     image:"Imagens/Brinco_pedras_prata.jpeg"
   },
   {
@@ -269,13 +269,13 @@ const products = [
   {
     id: 44 , name: "Anel de Cereja Zircônia - Regulavél", category: "aneis", price: "26,00",
     description: "",
-    tag: "",
+    tag: "Esgotado",
     image:"Imagens/Anel cereja.jpeg"
   },
   {
     id: 45, name: "Bracelete Inspiração Cartier Aço Inoxidável", category: "braceletes", price: "34,00",
     description: "",
-    tag: "",
+    tag: "Esgotado",
     image:"Imagens/Bracelete Insp.jpeg"
   },
   {
