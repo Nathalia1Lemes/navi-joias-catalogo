@@ -196,7 +196,7 @@ const products = [
   },
   {
     id: 32, name: "Colar Riviera Inicial - Prata", category: "colares", price: "R$ 47,00",
-    description: "",
+    description: "Letra V, N e E",
     tag: "",
     image:"Imagens/Colar_letraV.jpeg"
   },
