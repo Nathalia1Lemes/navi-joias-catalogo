@@ -17,12 +17,12 @@ const products = [
   {
     id: 2, name: "Kit 2 Pares + Piercing Fake", category: "brincos", price: "R$ 40,90",
     description: "",
-    tag: "",
+    tag: "Esgotado",
     image: "Imagens/Brinco_trio_prata.jpeg"
   },
   {
     id: 3, name: "Anel Solitário + Riviera ", category: "aneis", price: "R$ 42,90",
-    description: "Tamanho 18 e 24",
+    description: "Tamanho 18",
     tag: "",
     image: "Imagens/Anel_Riviera.jpeg"
   },
@@ -71,13 +71,13 @@ const products = [
   {
     id: 11, name: "Colar Gota Cristal - Prata", category: "colares", price: "R$ 27,50",
     description: "",
-    tag: "",
+    tag: "Esgotado",
     image:"Imagens/Colar_gota.jpeg"
   },
   {
     id: 12, name: "Conjunto Folheado Gravatinha Gota Vermelha", category: "conjuntos", price: "R$ 49,99 ",
     description: "",
-    tag: "",
+    tag: "Esgotado",
     image:"Imagens/Conjunto_gravata_pedra_vermelha.jpeg"
   },
   {
@@ -89,7 +89,7 @@ const products = [
   {
     id: 14, name: "Colar Folheado Nossa Senhora Cravejado", category: "colares", price: "R$ 39,99",
     description: "",
-    tag: "",
+    tag: "Esgotado",
     image:"Imagens/Colar_nossasenhora.jpeg"
   },
   {
@@ -215,7 +215,7 @@ const products = [
   {
     id: 35, name: "Pulseira Trio Flores Cravejada", category: "pulseiras", price: "R$ 39,99",
     description: "",
-    tag: "",
+    tag: "Esgotado",
     image:"Imagens/Pulseira_flores_prata.jpeg"
   },
   {
@@ -347,7 +347,7 @@ const products = [
   {
     id: 57, name: "Colar Trevo Aço Inoxidavel - Branco", category:"colares", price: "32,00",
     description: "",
-    tag: "",
+    tag: "Esgotado",
     image:"Imagens/Colar trevo Branco.jpeg"
   }
 ];
