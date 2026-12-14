@@ -40,7 +40,7 @@ const products = [
   },
   {
     id: 6, name: "Mini Argola Zircônia Colorido", category: "brincos", price: "R$ 19,90",
-    description: "",
+    description: "Esgotado",
     tag: "",
     image: "Imagens/Brinco_argolinha_colorido.jpeg"
   },
