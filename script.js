@@ -46,8 +46,8 @@ const products = [
   },
   {
     id: 7, name: "Anel Aço Inoxidável Tubo Fino", category: "aneis", price: "R$ 24,50",
-    description: "",
-    tag: "Tamanho 20",
+    description: "Tamanho 20",
+    tag: "",
     image: "Imagens/Anel_redondo.jpeg"
   },
   {
@@ -142,8 +142,8 @@ const products = [
   },
   {
     id: 23, name: "Anel Cravejado Reto Zircônia", category: "aneis", price: "R$ 22,25",
-    description: "",
-    tag: "Tamanho 17",
+    description: "Tamanho 17",
+    tag: "",
     image:"Imagens/Anel_prata.jpeg"
   },
   {
@@ -160,8 +160,8 @@ const products = [
   },
   {
     id: 26, name: "Anel Aço Inoxidável Coração Vazado", category: "aneis", price: "R$ 18,00",
-    description: "",
-    tag: "Tamanho 14 e 24",
+    description: "Tamanho 14 e 24",
+    tag: "",
     image:"Imagens/Anel_coração_vazado.jpeg"
   },
   {
@@ -178,8 +178,8 @@ const products = [
   },
   {
     id: 29, name: "Anel Solitário Coração Amarelo", category: "aneis", price: "R$ 22,50",
-    description: "",
-    tag: "Tamanho 21",
+    description: "Tamanho 21",
+    tag: "",
     image:"Imagens/Anel_coração_amarelo.jpeg"
   },
   {
@@ -226,8 +226,8 @@ const products = [
   },
   {
     id: 37, name: "Anel Cristal Oval Turquesa", category: "aneis", price: "R$ 23,00",
-    description: "",
-    tag: "Tamanho 21",
+    description: "Tamanho 21",
+    tag: "",
     image:"Imagens/Anel_azul.jpeg"
   },
   {
@@ -238,20 +238,20 @@ const products = [
   },
   {
     id: 39, name: "Anel Solitário Oval Premium", category: "aneis", price: "R$ 24,50",
-    description: "",
-    tag: "Tamanho 13",
+    description: "Tamanho 13",
+    tag: "",
     image:"Imagens/Anel_zirconia_dourado.jpeg"
   },
   {
     id: 40, name: "Anel Pizza - Prata", category: "aneis", price: "R$ 22,25",
-    description: "",
-    tag: "Tamanho 24",
+    description: "Tamanho 24",
+    tag: "",
     image:"Imagens/Anel_pizza_prata.jpeg"
   },
   {
     id: 41, name: "Anel Coração Cravejado - Prata", category: "aneis", price: "R$ 19,99",
-    description: "",
-    tag: "Tamanho 19",
+    description: "Tamanho 19",
+    tag: "",
     image:"Imagens/Anel_coração_prata.jpeg"
   },
   {
@@ -262,8 +262,8 @@ const products = [
   },
   {
     id: 43, name: "Anel Coração Cravejado - Dourado", category: "aneis", price: "R$ 19,99",
-    description: "",
-    tag: "Tamanho 26",
+    description: "Tamanho 26",
+    tag: "",
     image:"Imagens/Anel_coração_dourado.jpeg"
   },
   {
