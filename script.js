@@ -22,7 +22,7 @@ const products = [
   },
   {
     id: 3, name: "Anel Solitário + Riviera ", category: "aneis", price: "R$ 42,90",
-    description: "",
+    description: "Tamanho 18 e 24",
     tag: "",
     image: "Imagens/Anel_Riviera.jpeg"
   },
@@ -47,7 +47,7 @@ const products = [
   {
     id: 7, name: "Anel Aço Inoxidável Tubo Fino", category: "aneis", price: "R$ 24,50",
     description: "",
-    tag: "",
+    tag: "Tamanho 20",
     image: "Imagens/Anel_redondo.jpeg"
   },
   {
@@ -141,9 +141,9 @@ const products = [
     image:"Imagens/Pulseira_medalinha.jpeg"
   },
   {
-    id: 23, name: "Anel Cravejado Reto Zircônia - Regulavél", category: "aneis", price: "R$ 22,25",
+    id: 23, name: "Anel Cravejado Reto Zircônia", category: "aneis", price: "R$ 22,25",
     description: "",
-    tag: "",
+    tag: "Tamanho 17",
     image:"Imagens/Anel_prata.jpeg"
   },
   {
@@ -161,7 +161,7 @@ const products = [
   {
     id: 26, name: "Anel Aço Inoxidável Coração Vazado", category: "aneis", price: "R$ 18,00",
     description: "",
-    tag: "",
+    tag: "Tamanho 14 e 24",
     image:"Imagens/Anel_coração_vazado.jpeg"
   },
   {
@@ -179,7 +179,7 @@ const products = [
   {
     id: 29, name: "Anel Solitário Coração Amarelo", category: "aneis", price: "R$ 22,50",
     description: "",
-    tag: "",
+    tag: "Tamanho 21",
     image:"Imagens/Anel_coração_amarelo.jpeg"
   },
   {
@@ -190,7 +190,7 @@ const products = [
   },
   {
     id: 31, name: "Anel Letra Cravejado Regulável - Prata", category: "aneis", price: "R$ 25,00",
-    description: "",
+    description: "Letra M - Tamanho 17 / Letra B - Tamanho 17",
     tag: "",
     image:"Imagens/Anel_letra_M.jpeg"
   },
@@ -208,7 +208,7 @@ const products = [
   },
   {
     id: 34, name: "Anel Letra Cravejado Regulável - Dourado", category: "aneis", price: "R$ 25,00",
-    description: "",
+    description: "Letra J - Tamanho 17 / Letra A - Tamnho 17",
     tag: "",
     image:"Imagens/Anel_letra_J.jpeg"
   },
@@ -220,14 +220,14 @@ const products = [
   },
   {
     id: 36, name: "Anel Pizza - Dourado", category: "aneis", price: "R$ 22,25",
-    description: "",
+    description: "Tamanho 22",
     tag: "",
     image:"Imagens/Anel_pizza_dourado.jpeg"
   },
   {
     id: 37, name: "Anel Cristal Oval Turquesa", category: "aneis", price: "R$ 23,00",
     description: "",
-    tag: "",
+    tag: "Tamanho 21",
     image:"Imagens/Anel_azul.jpeg"
   },
   {
@@ -239,19 +239,19 @@ const products = [
   {
     id: 39, name: "Anel Solitário Oval Premium", category: "aneis", price: "R$ 24,50",
     description: "",
-    tag: "",
+    tag: "Tamanho 13",
     image:"Imagens/Anel_zirconia_dourado.jpeg"
   },
   {
     id: 40, name: "Anel Pizza - Prata", category: "aneis", price: "R$ 22,25",
     description: "",
-    tag: "",
+    tag: "Tamanho 24",
     image:"Imagens/Anel_pizza_prata.jpeg"
   },
   {
     id: 41, name: "Anel Coração Cravejado - Prata", category: "aneis", price: "R$ 19,99",
     description: "",
-    tag: "",
+    tag: "Tamanho 19",
     image:"Imagens/Anel_coração_prata.jpeg"
   },
   {
@@ -263,7 +263,7 @@ const products = [
   {
     id: 43, name: "Anel Coração Cravejado - Dourado", category: "aneis", price: "R$ 19,99",
     description: "",
-    tag: "",
+    tag: "Tamanho 26",
     image:"Imagens/Anel_coração_dourado.jpeg"
   },
   {
