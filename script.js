@@ -160,7 +160,7 @@ const products = [
   },
   {
     id: 26, name: "Anel Aço Inoxidável Coração Vazado", category: "aneis", price: "R$ 18,00",
-    description: "Tamanho 24",
+    description: "Tamanho 14",
     tag: "",
     image:"Imagens/Anel_coração_vazado.jpeg"
   },
