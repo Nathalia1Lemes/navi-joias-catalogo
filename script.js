@@ -239,7 +239,7 @@ const products = [
   {
     id: 39, name: "Anel Solitário Oval Premium", category: "aneis", price: "R$ 24,50",
     description: "Tamanho 13",
-    tag: "",
+    tag: "Esgotado",
     image:"Imagens/Anel_zirconia_dourado.jpeg"
   },
   {
