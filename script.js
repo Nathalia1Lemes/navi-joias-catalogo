@@ -201,7 +201,7 @@ const products = [
     image:"Imagens/Colar_letraV.jpeg"
   },
   {
-    id: 33, name: "Pulseira Riviera Folheada", category: "", price: "R$ 47,80",
+    id: 33, name: "Pulseira Riviera Folheada", category: "pulseiras", price: "R$ 47,80",
     description: "",
     tag: "",
     image:"Imagens/Pulseira_riviera.jpeg"
