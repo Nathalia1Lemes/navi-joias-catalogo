@@ -53,7 +53,7 @@ const products = [
   {
     id: 8, name: "Pulseira Insp. CD Aço Inodável - Dourado", category: "pulseiras", price: "R$ 25,90",
     description: "",
-    tag: "",
+    tag: "Esgotado",
     image: "Imagens/Pulseira_insp_dourada.jpeg"
   },
   {
@@ -143,7 +143,7 @@ const products = [
   {
     id: 23, name: "Anel Cravejado Reto Zircônia", category: "aneis", price: "R$ 22,25",
     description: "Tamanho 17",
-    tag: "",
+    tag: "Esgotado",
     image:"Imagens/Anel_prata.jpeg"
   },
   {
@@ -160,7 +160,7 @@ const products = [
   },
   {
     id: 26, name: "Anel Aço Inoxidável Coração Vazado", category: "aneis", price: "R$ 18,00",
-    description: "Tamanho 14 e 24",
+    description: "Tamanho 24",
     tag: "",
     image:"Imagens/Anel_coração_vazado.jpeg"
   },
@@ -221,7 +221,7 @@ const products = [
   {
     id: 36, name: "Anel Pizza - Dourado", category: "aneis", price: "R$ 22,25",
     description: "Tamanho 22",
-    tag: "",
+    tag: "Esgotado",
     image:"Imagens/Anel_pizza_dourado.jpeg"
   },
   {
