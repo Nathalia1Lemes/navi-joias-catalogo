@@ -22,8 +22,8 @@ const products = [
   },
   {
     id: 3, name: "Anel Solitário + Riviera ", category: "aneis", price: "R$ 42,90",
-    description: "Tamanho 18",
-    tag: "",
+    description: "",
+    tag: "Esgotado",
     image: "Imagens/Anel_Riviera.jpeg"
   },
   {
@@ -65,7 +65,7 @@ const products = [
   {
     id: 10, name: "Bracelete Cristal Coração Verde", category: "braceletes", price: "R$ 29,90",
     description: "",
-    tag: "",
+    tag: "Esgotado",
     image:"Imagens/Bracelete.jpeg"
   },
   {
