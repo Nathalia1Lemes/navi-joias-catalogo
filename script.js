@@ -113,7 +113,7 @@ const products = [
   {
     id: 18, name: "Pulseira Folheada Corações Vazados", category: "pulseiras", price: "R$ 23,90",
     description: "",
-    tag: "",
+    tag: "Esgotado",
     image:"Imagens/Pulseira_coração_vazado.jpeg"
   },
   {
@@ -196,7 +196,7 @@ const products = [
   },
   {
     id: 32, name: "Colar Riviera Inicial - Prata", category: "colares", price: "R$ 47,00",
-    description: "Letra V, N e E",
+    description: "Letra V e N",
     tag: "",
     image:"Imagens/Colar_letraV.jpeg"
   },
@@ -227,7 +227,7 @@ const products = [
   {
     id: 37, name: "Anel Cristal Oval Turquesa", category: "aneis", price: "R$ 23,00",
     description: "Tamanho 21",
-    tag: "",
+    tag: "Esgotado",
     image:"Imagens/Anel_azul.jpeg"
   },
   {
