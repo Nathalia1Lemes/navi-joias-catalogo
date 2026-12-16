@@ -29,7 +29,7 @@ const products = [
   {
     id: 4, name: "Pulseira Foheada Cartier", category: "pulseiras", price: "R$ 24,98",
     description: "",
-    tag: "",
+    tag: "Esgotado",
     image: "Imagens/Pulseira_cartie.jpeg"
   },
   {
