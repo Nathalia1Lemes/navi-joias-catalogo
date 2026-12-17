@@ -119,7 +119,7 @@ const products = [
   {
     id: 19, name: "Pulseira Zircônia Rosa", category: "pulseiras", price: "R$ 29,99",
     description: "",
-    tag: "",
+    tag: "Esgotado",
     image:"Imagens/Pulseira_riviera_rosabebe.jpeg"
   },
   {
@@ -208,7 +208,7 @@ const products = [
   },
   {
     id: 34, name: "Anel Letra Cravejado Regulável - Dourado", category: "aneis", price: "R$ 25,00",
-    description: "Letra J - Tamanho 17 / Letra A - Tamnho 17",
+    description: "Letra A - Tamnho 17",
     tag: "",
     image:"Imagens/Anel_letra_J.jpeg"
   },
@@ -233,7 +233,7 @@ const products = [
   {
     id: 38, name: "Brinco Earcuff Cristal - Dourado", category: "brincos", price: "R$ 34,00",
     description: "",
-    tag: "",
+    tag: "Esgotado",
     image:"Imagens/Brinco_pedras_dourado.jpeg"
   },
   {
@@ -323,7 +323,7 @@ const products = [
   {
     id: 53, name: "Relogio Courino Inspiração Cartier", category: "relogios", price: "69,90",
     description: "",
-    tag: "",
+    tag: "Esgotado",
     image:"Imagens/Relogio Bulseira de couro.jpeg"
   },
   {
