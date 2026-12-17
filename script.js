@@ -83,7 +83,7 @@ const products = [
   {
     id: 13, name: "Pulseira Folheada Coração", category: "pulseiras", price: "R$ 23,90",
     description: "",
-    tag: "",
+    tag: "Esgotado",
     image:"Imagens/Pulseira_medalha_coração.jpeg"
   },
   {
