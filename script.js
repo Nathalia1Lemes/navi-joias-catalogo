@@ -149,7 +149,7 @@ const products = [
   {
     id: 24, name: "Colar Riviera Menino Colorido", category: "colares", price: "R$ 42,98",
     description: "",
-    tag: "",
+    tag: "Esgotado",
     image:"Imagens/Colar_menino.jpeg"
   },
   {
@@ -311,7 +311,7 @@ const products = [
   {
     id: 51, name: "Pulseira Riviera Aço Inoxidável", category: "pulseiras", price: "39,99",
     description: "",
-    tag: "",
+    tag: "Esgotado",
     image:"Imagens/Pulseira Riviera.jpeg"
   },
   {
