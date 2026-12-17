@@ -203,7 +203,7 @@ const products = [
   {
     id: 33, name: "Pulseira Riviera Folheada", category: "pulseiras", price: "R$ 47,80",
     description: "",
-    tag: "",
+    tag: "Esgotado",
     image:"Imagens/Pulseira_riviera.jpeg"
   },
   {
