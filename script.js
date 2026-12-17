@@ -329,7 +329,7 @@ const products = [
   {
     id: 54, name: "Colar Trevo Aço Inoxidavel - Preto", category:"colares", price: "32,00",
     description: "",
-    tag: "",
+    tag: "Esgotado",
     image:"Imagens/Colar trevo petro.jpeg"
   },
   {
@@ -341,7 +341,7 @@ const products = [
   {
     id: 56, name: "Conjunto Trevo Aço Inoxidável - Branco", category:"conjuntos", price: "42,99",
     description: "",
-    tag: "",
+    tag: "Esgotado",
     image:"Imagens/Conjunto Trevo Branco.jpeg"
   },
   {
