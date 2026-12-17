@@ -208,7 +208,7 @@ const products = [
   },
   {
     id: 34, name: "Anel Letra Cravejado Regulável - Dourado", category: "aneis", price: "R$ 25,00",
-    description: "Letra A - Tamnho 17",
+    description: "Letra A - Tamanho 17",
     tag: "",
     image:"Imagens/Anel_letra_J.jpeg"
   },
