@@ -107,7 +107,7 @@ const products = [
   {
     id: 17, name: "Colar Folheado Oval", category: "colares", price: "R$ 29,99",
     description: "",
-    tag: "",
+    tag: "Esgotado",
     image:"Imagens/Colar_oval.jpeg"
   },
   {
@@ -137,7 +137,7 @@ const products = [
   {
     id: 22, name: "Pulseira Folheada Medalinhas", category: "pulseiras", price: "R$ 23,90",
     description: "",
-    tag: "",
+    tag: "Esgotado",
     image:"Imagens/Pulseira_medalinha.jpeg"
   },
   {
@@ -173,7 +173,7 @@ const products = [
   {
     id: 28, name: "Pulseira Insp. CD Aço Inodável - Prata", category: "pulseiras", price: "R$ 25,90",
     description: "",
-    tag: "",
+    tag: "Esgotado",
     image:"Imagens/Pulseira_insp_prata.jpeg"
   },
   {
@@ -287,7 +287,7 @@ const products = [
   {
     id: 47, name: "Brinco Cereja", category: "brincos", price: "22,00",
     description: "",
-    tag: "",
+    tag: "Esgotado",
     image:"Imagens/Brinco Cereja.jpeg"
   },
   {
