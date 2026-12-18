@@ -101,7 +101,7 @@ const products = [
   {
     id: 16, name: "Colar Folheado Perola", category: "colares", price: "R$ 32,50",
     description: "",
-    tag: "",
+    tag: "Esgotado",
     image:"Imagens/Colar_perola.jpeg"
   },
   {
@@ -142,7 +142,7 @@ const products = [
   },
   {
     id: 23, name: "Anel Cravejado Reto Zircônia", category: "aneis", price: "R$ 22,25",
-    description: "Tamanho 17",
+    description: "",
     tag: "Esgotado",
     image:"Imagens/Anel_prata.jpeg"
   },
@@ -208,8 +208,8 @@ const products = [
   },
   {
     id: 34, name: "Anel Letra Cravejado Regulável - Dourado", category: "aneis", price: "R$ 25,00",
-    description: "Letra A - Tamanho 17",
-    tag: "",
+    description: "",
+    tag: "Esgotado",
     image:"Imagens/Anel_letra_J.jpeg"
   },
   {
