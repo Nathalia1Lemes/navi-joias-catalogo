@@ -185,7 +185,7 @@ const products = [
   {
     id: 30, name: "Pulseira Flor 4 Pétalas Colorido", category: "pulseiras", price: "R$ 47,80",
     description: "",
-    tag: "",
+    tag: "Esgotado",
     image:"Imagens/Pulseira_flor.jpeg"
   },
   {
@@ -305,7 +305,7 @@ const products = [
   {
     id: 50, name: "Brinco Alongado Zircônia - Dourado", category: "brincos", price: "25,00",
     description: "",
-    tag: "",
+    tag: "Esgotado",
     image:"Imagens/Brinco Brilho Dourado.jpeg"
   },
   {
