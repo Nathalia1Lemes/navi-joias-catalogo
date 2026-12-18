@@ -11,7 +11,7 @@ const products = [
   {
     id: 1, name: "Colar Duplo Folheado Coração", category: "colares", price: "R$ 39,99",
     description: "",
-    tag: "",
+    tag: "Esgotado",
     image: "Imagens/Colar_duplo.jpeg"
   },
   {
@@ -35,7 +35,7 @@ const products = [
   {
     id: 5, name: "Colar Veneziana Esfera Tam. P", category: "colares", price: "R$ 20,99",
     description: "",
-    tag: "",
+    tag: "Esgotado",
     image: "Imagens/Colar_esfera_P.jpeg"
   },
   {
