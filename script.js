@@ -35,7 +35,7 @@ const products = [
   {
     id: 5, name: "Brinco Meia Pétala", category: "brincos", price: "R$ 25,90",
     description: "",
-    tag: "",
+    tag: "Esgotado",
     image: "Imagens/Brinco_flor.jpeg"
   },
   {
