@@ -108,7 +108,7 @@ const products = [
     id: 17, name: "Anel Cristal Oval Vermelho", category: "aneis", price: "R$ 25,99",
     description: "",
     tag: "",
-    image:"Imagens/Anel_Vermelho.jpeg"
+    image:"Imagens/Anel_vermelho.jpeg"
   },
   {
     id: 18, name: "Brinco Coração Cristal Click", category: "brincos", price: "R$ 26,90",
