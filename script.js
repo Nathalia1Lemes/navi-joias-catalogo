@@ -237,7 +237,7 @@ const products = [
     image:"Imagens/anelcoracaoprata.jpeg"
   },
   {
-    id: 39, name: "Pulseira Hand Chain Estrela", category:"puseiras", price: "35,99",
+    id: 39, name: "Pulseira Hand Chain Estrela", category:"pulseiras", price: "35,99",
     description: "",
     tag: "",
     image:"Imagens/Pulseira_dedos1.jpeg"
