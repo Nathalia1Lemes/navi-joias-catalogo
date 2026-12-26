@@ -15,7 +15,7 @@ const products = [
     image: "Imagens/anel_cristal_pedraria.jpeg"
   },
   {
-    id: 2, name: "Pulseira Reta Coração Cravejado Dourado", category: "pulseira", price: "R$ 42,90",
+    id: 2, name: "Pulseira Reta Coração Cravejado Dourado", category: "pulseiras", price: "R$ 42,90",
     description: "",
     tag: "",
     image: "Imagens/Pulseira_coracao_cravejado_dourada.jpeg"
@@ -75,7 +75,7 @@ const products = [
     image:"Imagens/Brinco_Coracao_amarelo.jpeg"
   },
   {
-    id: 12, name: "Escapulário Religioso", category: "Colares", price: "R$ 59,99",
+    id: 12, name: "Escapulário Religioso", category: "colares", price: "R$ 59,99",
     description: "",
     tag: "",
     image:"Imagens/escapulario.jpeg"
@@ -87,7 +87,7 @@ const products = [
     image:"Imagens/brincocoracaotrio.jpeg"
   },
   {
-    id: 14, name: "Anel Solitário Fino com Pedra Quadrada", category: "brincos", price: "R$ 20,99",
+    id: 14, name: "Anel Solitário Fino com Pedra Quadrada", category: "aneis", price: "R$ 20,99",
     description: "",
     tag: "",
     image:"Imagens/Anel_Solitario_fino.jpeg"
