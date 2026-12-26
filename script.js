@@ -23,7 +23,7 @@ const products = [
   {
     id: 3, name: "Anel Solitário + Riviera ", category: "aneis", price: "R$ 42,90",
     description: "",
-    tag: "",
+    tag: "Esgotado",
     image: "Imagens/Anel_Riviera.jpeg"
   },
   {
@@ -33,10 +33,10 @@ const products = [
     image: "Imagens/brinco_onda.jpeg"
   },
   {
-    id: 5, name: "Brinco Meia Pétala", category: "brincos", price: "R$ 25,90",
+    id: 5, name: "Pulseira Cravejada Folheada Dourada", category: "pulseiras", price: "R$ 67,90",
     description: "",
-    tag: "Esgotado",
-    image: "Imagens/Brinco_flor.jpeg"
+    tag: "",
+    image: "Imagens/pulseiragotadourada.jpeg"
   },
   {
     id: 6, name: "Colar Premium Esfera", category: "colares", price: "R$ 119,90",
@@ -81,10 +81,10 @@ const products = [
     image:"Imagens/escapulario.jpeg"
   },
   {
-    id: 13, name: "Pulseira Reta Coração Cravejado Prata", category: "pulseiras", price: "R$ 42,90",
+    id: 13, name: "Brinco Trio Coração", category: "brincos", price: "R$ 28,90",
     description: "",
     tag: "",
-    image:"Imagens/Pulseira_coracao_cravejado_prata.jpeg"
+    image:"Imagens/brincocoracaotrio.jpeg"
   },
   {
     id: 14, name: "Anel Solitário Fino com Pedra Quadrada", category: "brincos", price: "R$ 20,99",
@@ -108,7 +108,7 @@ const products = [
     id: 17, name: "Anel Cristal Oval Vermelho", category: "aneis", price: "R$ 25,99",
     description: "",
     tag: "",
-    image:"Imagens/Anel_vermelho.jpeg"
+    image:"Imagens/Anel_Vermelho.jpeg"
   },
   {
     id: 18, name: "Brinco Coração Cristal Click", category: "brincos", price: "R$ 26,90",
@@ -117,28 +117,28 @@ const products = [
     image:"Imagens/brinco_coracao_cristal.jpeg"
   },
   {
-    id: 19, name: "Conjunto Esfera Cravejado", category: "conjuntos", price: "R$ 48,99",
+    id: 19, name: "Cordão Baiano Dourado", category: "colares", price: "R$ 42,90",
     description: "",
     tag: "",
-    image:"Imagens/Conjunto_esfera_cravejado.jpeg"
+    image:"Imagens/colarbaiano.jpeg"
   },
   {
-    id: 20, name: "Brinco Trio Esfera Dourado", category: "brincos", price: "R$ 47,90",
+    id: 20, name: "Pulseira Cravejada Folheada Prata", category: "pulseiras", price: "R$ 79,99",
     description: "",
     tag: "",
-    image:"Imagens/Brinco_trio_esfera_dourado.jpeg"
+    image:"Imagens/pulseiragotaprata.jpeg"
   },
   {
-    id: 21, name: "Anel Cristal Regulável Prata", category: "aneis", price: "R$ 24,99",
+    id: 21, name: "Conjunto Coração Dourado", category: "conjuntos", price: "R$ 49,99",
     description: "",
     tag: "",
-    image:"Imagens/anel_cristal_regulavel_prata.jpeg"
+    image:"Imagens/conjuntocoracao.jpeg"
   },
   {
-    id: 22, name: "Anel Duplo Cristal Solitário Dourado", category: "aneis", price: "R$ 29,90",
+    id: 22, name: "Brinco Ponto de Luz", category: "brincos", price: "R$ 16,90",
     description: "",
     tag: "",
-    image:"Imagens/Anel_duplo_cravejado_dourado.jpeg"
+    image:"Imagens/brincopontodeluz.jpeg"
   },
   {
     id: 23, name: "Brinco Trio Esfera Prata", category: "brincos", price: "R$ 47,90",
@@ -177,10 +177,10 @@ const products = [
     image:"Imagens/Anel_letra_M.jpeg"
   },
   {
-    id: 29, name: "Colar Riviera Inicial - Prata", category: "colares", price: "R$ 47,00",
-    description: "Letra V e N",
+    id: 29, name: "Escapulario Nossa Senhora", category: "colares", price: "R$ 59,99",
+    description: "",
     tag: "",
-    image:"Imagens/Colar_letraV.jpeg"
+    image:"Imagens/escapulariodourado.jpeg"
   },
   {
     id: 30, name: "Anel Pizza - Prata", category: "aneis", price: "R$ 22,25",
@@ -195,10 +195,10 @@ const products = [
     image:"Imagens/Anel_coração_prata.jpeg"
   },
   {
-    id: 32, name: "Anel Coração Cravejado - Dourado", category: "aneis", price: "R$ 19,99",
-    description: "Tamanho 26",
+    id: 32, name: "Pulseira Trevo Preto", category: "pulseiras", price: "R$ 34,99",
+    description: "",
     tag: "",
-    image:"Imagens/Anel_coração_dourado.jpeg"
+    image:"Imagens/pulseiratrevopreto.jpeg"
   },
   {
     id: 33, name: "Brinco Alongado Zircônia - Prata", category: "brincos", price: "25,00",
@@ -213,10 +213,10 @@ const products = [
     image:"Imagens/Colar riviera.jpeg"
   },
   {
-    id: 35, name: "Relógio Impiração Bicolor", category: "relogios", price: "79,99",
+    id: 35, name: "Colar Espirito Santo", category: "colares", price: "36,99",
     description: "",
     tag: "",
-    image:"Imagens/Relogio Bicolor.jpeg"
+    image:"Imagens/colarespirito.jpeg"
   },
   {
     id: 36, name: "Pulseira Riviera Aço Inoxidável", category: "pulseiras", price: "39,99",
@@ -231,16 +231,46 @@ const products = [
     image:"Imagens/Cunjunto Pedra.jpeg"
   },
   {
-    id: 38, name: "Relogio Bracelete Inspiração", category:"relogios", price: "59,90",
+    id: 38, name: "Anel Folheado Coração Prata", category:"aneis", price: "47,99",
     description: "",
     tag: "",
-    image:"Imagens/Relogio Bracelete.jpeg"
+    image:"Imagens/anelcoracaoprata.jpeg"
   },
   {
     id: 39, name: "Pulseira Hand Chain Estrela", category:"puseiras", price: "35,99",
     description: "",
     tag: "",
     image:"Imagens/Pulseira_dedos1.jpeg"
+  },
+    {
+    id: 40, name: "Brinco Argola Cravejado", category:"brincos", price: "38,99",
+    description: "",
+    tag: "",
+    image:"Imagens/brincoclick.jpeg"
+  },
+    {
+    id: 41, name: "Pulseira de Mão Folheada Prata", category:"pulseiras", price: "29,99",
+    description: "",
+    tag: "",
+    image:"Imagens/pulseirademaoprata.jpeg"
+  },
+    {
+    id: 42, name: "Bracelete Inspiração Dourado", category:"braceletes", price: "42,90",
+    description: "",
+    tag: "",
+    image:"Imagens/braceletedourado.jpeg"
+  },
+    {
+    id: 43, name: "Brinco Folheado Flor Cereja", category:"brincos", price: "30,99",
+    description: "",
+    tag: "",
+    image:"Imagens/Brincovermelho.jpeg"
+  },
+    {
+    id: 44, name: "Conjunto Brelete + Anel", category:"braceletes", price: "66,99",
+    description: "",
+    tag: "",
+    image:"Imagens/conjuntobracelete.jpeg"
   }
 ];
 
