@@ -231,7 +231,7 @@ const products = [
     image:"Imagens/Cunjunto Pedra.jpeg"
   },
   {
-    id: 38, name: "Anel Folheado Coração Prata", category:"aneis", price: "47,99",
+    id: 38, name: "Anel Folheado Coração Prata", category:"aneis", price: "29,90",
     description: "",
     tag: "",
     image:"Imagens/anelcoracaoprata.jpeg"
