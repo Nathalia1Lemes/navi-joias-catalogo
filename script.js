@@ -33,7 +33,7 @@ const products = [
     image: "Imagens/brinco_onda.jpeg"
   },
   {
-    id: 5, name: "Pulseira Cravejada Folheada Dourada", category: "pulseiras", price: "R$ 67,90",
+    id: 5, name: "Pulseira Cravejada Folheada Dourada", category: "pulseiras", price: "R$ 53,90",
     description: "",
     tag: "",
     image: "Imagens/pulseiragotadourada.jpeg"
@@ -63,7 +63,7 @@ const products = [
     image:"Imagens/Conjunto_virginia.jpeg"
   },
   {
-    id: 10, name: "Bracelete Cristal Coração Verde", category: "braceletes", price: "R$ 32,90",
+    id: 10, name: "Bracelete Cristal Coração Verde", category: "braceletes", price: "R$ 34,90",
     description: "",
     tag: "",
     image:"Imagens/Bracelete.jpeg"
@@ -99,7 +99,7 @@ const products = [
     image:"Imagens/Brinco_longo_dourado.jpeg"
   },
   {
-    id: 16, name: "Bracelete Flexível Oval Verde", category: "braceletes", price: "R$ 32,90",
+    id: 16, name: "Bracelete Flexível Oval Verde", category: "braceletes", price: "R$ 34,90",
     description: "",
     tag: "",
     image:"Imagens/bracelete_verde.jpeg"
@@ -123,7 +123,7 @@ const products = [
     image:"Imagens/colarbaiano.jpeg"
   },
   {
-    id: 20, name: "Pulseira Cravejada Folheada Prata", category: "pulseiras", price: "R$ 79,99",
+    id: 20, name: "Pulseira Cravejada Folheada Prata", category: "pulseiras", price: "R$ 66,99",
     description: "",
     tag: "",
     image:"Imagens/pulseiragotaprata.jpeg"
@@ -267,7 +267,7 @@ const products = [
     image:"Imagens/Brincovermelho.jpeg"
   },
     {
-    id: 44, name: "Conjunto Brelete + Anel", category:"braceletes", price: "66,99",
+    id: 44, name: "Conjunto Brelete + Anel", category:"braceletes", price: "50,99",
     description: "",
     tag: "",
     image:"Imagens/conjuntobracelete.jpeg"
